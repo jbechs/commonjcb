@@ -477,7 +477,7 @@
     </div>
     <div class="header">
       <h1>common<br><span style="display:block">manager</span></h1>
-      <div class="subtitle">v10 · RC1</div>
+      <div class="subtitle">v10 · RC2</div>
     </div>
 
     <label for="startTime">Start Time</label>
@@ -508,16 +508,16 @@
     <!-- Physical cue experiment: independent browsing context; no show-clock hooks. -->
     <details id="physicalCuePanel" style="border:1px solid rgba(255,255,255,.22);border-radius:9px;padding:12px;text-align:left;min-width:0;background:rgba(0,0,0,.18)">
       <summary style="cursor:pointer;font-weight:600;padding:8px;color:#f1dadd">Physical Cues</summary>
-      <p style="font-size:.8rem;color:#d4b0b4;line-height:1.4">Independent manual controls. Requires bridge v2 running on this computer.</p>
-      <iframe id="physicalCueFrame" title="Physical Cue Manager v2" style="display:block;width:100%;height:900px;border:0;border-radius:7px;background:#11171c" referrerpolicy="no-referrer"></iframe>
-      <p style="font-size:.8rem"><a href="./common-physical-cues-v2.html" target="_blank" rel="noopener noreferrer" style="color:#f1dadd">Open standalone cue manager</a></p>
+      <p style="font-size:.8rem;color:#d4b0b4;line-height:1.4">Independent manual controls. Requires bridge v2 running on the host Mac and a private Tailscale connection.</p>
+      <iframe id="physicalCueFrame" title="Physical Cue Manager v3 Mobile" style="display:block;width:100%;height:900px;border:0;border-radius:7px;background:#11171c" referrerpolicy="no-referrer"></iframe>
+      <p style="font-size:.8rem"><a href="./common-physical-cues-v3-mobile.html" target="_blank" rel="noopener noreferrer" style="color:#f1dadd">Open standalone cue manager</a></p>
     </details>
     <script>
     (() => {
       const panel = document.getElementById('physicalCuePanel');
       const frame = document.getElementById('physicalCueFrame');
       panel.addEventListener('toggle', () => {
-        if (panel.open && !frame.hasAttribute('src')) frame.src = './common-physical-cues-v2.html';
+        if (panel.open && !frame.hasAttribute('src')) frame.src = './common-physical-cues-v3-mobile.html';
       });
     })();
     </script>
